@@ -8,8 +8,7 @@ type StartIngressEvent = {
 }
 
 export type IngressEventStart =
-  | { state: 'duplicate'; messageId: string }
-  | { state: 'started' }
+  { state: 'duplicate'; messageId: string } | { state: 'started' }
 
 export async function startIngressEvent(
   db: D1Database,
